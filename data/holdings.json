@@ -1,178 +1,178 @@
 {
   "sourceUrl": "https://www.imgp.com/us/fund/us53700t8273-imgp-dbi-managed-futures-strategy-etf/#portfolio",
-  "fetchedAt": "2026-12-04T10:34:46.565Z",
-  "asOf": "12/03/2026",
-  "netAssets": 5238611683.99,
+  "fetchedAt": "2026-12-04T19:42:27.204Z",
+  "asOf": "12/04/2026",
+  "netAssets": 5225632187.84,
   "holdings": [
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "EURO FX CURR FUT DEC26",
       "cusip": "ADI2RVYK0",
       "ticker": "ECZ6",
-      "sharesQty": -2460750000,
-      "marketValue": -2668314262.5,
+      "sharesQty": -2476750000,
+      "marketValue": -2680215012.5,
       "weight": -0.51
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "US 2YR NOTE (CBT) MAR27",
       "cusip": "ADI3CFVN6",
       "ticker": "TUH7",
-      "sharesQty": -2496800000,
-      "marketValue": -2538738449.98,
-      "weight": -0.48
+      "sharesQty": -2513000000,
+      "marketValue": -2555406875,
+      "weight": -0.49
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "US 10YR NOTE (CBT)MAR27",
       "cusip": "ADI3C4RS5",
       "ticker": "TYH7",
-      "sharesQty": -2225800000,
-      "marketValue": -2348566781.25,
+      "sharesQty": -2240300000,
+      "marketValue": -2363516500,
       "weight": -0.45
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "US LONG BOND(CBT) MAR27",
       "cusip": "ADI3CLT14",
       "ticker": "USH7",
-      "sharesQty": -850600000,
-      "marketValue": -897383000,
+      "sharesQty": -856100000,
+      "marketValue": -903453031.25,
       "weight": -0.17
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "GOLD 100 OZ FUTR FEB27",
       "cusip": "ADI391898",
       "ticker": "GCG7",
-      "sharesQty": -145500,
-      "marketValue": -535367250,
-      "weight": -0.1
+      "sharesQty": -146400,
+      "marketValue": -552059760,
+      "weight": -0.11
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "MSCI EAFEDEC26",
       "cusip": "ADI2VD121",
       "ticker": "MFSZ6",
-      "sharesQty": -57250,
-      "marketValue": -174463650,
+      "sharesQty": -57650,
+      "marketValue": -175803675,
       "weight": -0.03
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797UE5",
       "ticker": "-",
       "sharesQty": 6000000,
-      "marketValue": 5904852.66,
+      "marketValue": 5905577.64,
       "weight": 0
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WS2",
       "ticker": "-",
       "sharesQty": 60000000,
-      "marketValue": 59578710,
+      "marketValue": 59586212.4,
       "weight": 0.01
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "MSCI EMGMKT DEC26",
       "cusip": "ADI2VCHN0",
       "ticker": "MESZ6",
-      "sharesQty": 146450,
-      "marketValue": 223951340,
+      "sharesQty": 147400,
+      "marketValue": 227379240,
       "weight": 0.04
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WU7",
       "ticker": "-",
       "sharesQty": 250000000,
-      "marketValue": 246243930,
+      "marketValue": 246287217.5,
       "weight": 0.05
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797VQ7",
       "ticker": "-",
       "sharesQty": 300100000,
-      "marketValue": 292336046.88,
+      "marketValue": 292374525.7,
       "weight": 0.06
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WT0",
       "ticker": "-",
-      "sharesQty": 425000000,
-      "marketValue": 407692771.75,
-      "weight": 0.08
+      "sharesQty": 475000000,
+      "marketValue": 455769302,
+      "weight": 0.09
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "S+P500 EMINI FUT DEC26",
       "cusip": "ADI2VB4H9",
       "ticker": "ESZ6",
-      "sharesQty": 61500,
-      "marketValue": 456007125,
+      "sharesQty": 61900,
+      "marketValue": 459019450,
       "weight": 0.09
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "WTI CRUDEFUTURE FEB27",
       "cusip": "ADI37PDH3",
       "ticker": "CLG7",
-      "sharesQty": 5516000,
-      "marketValue": 473327960,
+      "sharesQty": 5552000,
+      "marketValue": 462481600,
       "weight": 0.09
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WA1",
       "ticker": "-",
       "sharesQty": 690200000,
-      "marketValue": 667476186.5,
+      "marketValue": 667593651.63,
       "weight": 0.13
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WJ2",
       "ticker": "-",
       "sharesQty": 825070000,
-      "marketValue": 794561716.64,
+      "marketValue": 794705130.31,
       "weight": 0.15
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "JPN YEN CURR FUT DEC26",
       "cusip": "ADI2RTRS6",
       "ticker": "JYZ6",
-      "sharesQty": 25322500,
-      "marketValue": 1576199012.5,
+      "sharesQty": 25487500,
+      "marketValue": 1586596875,
       "weight": 0.3
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797VR5",
       "ticker": "-",
       "sharesQty": 1920000000,
-      "marketValue": 1862975750.4,
+      "marketValue": 1863398515.2,
       "weight": 0.36
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "securityName": "TOTAL NET ASSETS",
       "cusip": "-",
       "ticker": "-",
       "sharesQty": null,
-      "marketValue": 5238611683.99,
+      "marketValue": 5225632187.84,
       "weight": null
     }
   ]
