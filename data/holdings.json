@@ -1,178 +1,178 @@
 {
   "sourceUrl": "https://www.imgp.com/us/fund/us53700t8273-imgp-dbi-managed-futures-strategy-etf/#portfolio",
-  "fetchedAt": "2026-12-10T09:17:17.961Z",
-  "asOf": "12/09/2026",
-  "netAssets": 5267766529.37,
+  "fetchedAt": "2026-12-11T04:22:56.145Z",
+  "asOf": "12/10/2026",
+  "netAssets": 5271599664.85,
   "holdings": [
     {
-      "date": "12/09/2026",
-      "securityName": "EURO FX CURR FUT DEC26",
-      "cusip": "ADI2RVYK0",
-      "ticker": "ECZ6",
+      "date": "12/10/2026",
+      "securityName": "E-MINI CRUDE OIL MAR27",
+      "cusip": "ADI395L03",
+      "ticker": "ECH7",
       "sharesQty": -2616000000,
-      "marketValue": -2842545600,
-      "weight": -0.54
+      "marketValue": -209986320000,
+      "weight": -39.83
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "US 2YR NOTE (CBT) MAR27",
       "cusip": "ADI3CFVN6",
       "ticker": "TUH7",
       "sharesQty": -2249600000,
-      "marketValue": -2289583130.62,
+      "marketValue": -2291955761.25,
       "weight": -0.43
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "US 10YR NOTE (CBT)MAR27",
       "cusip": "ADI3C4RS5",
       "ticker": "TYH7",
       "sharesQty": -2116300000,
-      "marketValue": -2242947328.13,
+      "marketValue": -2252206140.63,
       "weight": -0.43
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "US LONG BOND(CBT) MAR27",
       "cusip": "ADI3CLT14",
       "ticker": "USH7",
       "sharesQty": -847600000,
-      "marketValue": -901899375,
+      "marketValue": -909315875,
       "weight": -0.17
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "GOLD 100 OZ FUTR FEB27",
       "cusip": "ADI391898",
       "ticker": "GCG7",
       "sharesQty": -136900,
-      "marketValue": -519822990,
+      "marketValue": -520466420,
       "weight": -0.1
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "MSCI EAFEDEC26",
       "cusip": "ADI2VD121",
       "ticker": "MFSZ6",
       "sharesQty": -157700,
-      "marketValue": -478556420,
+      "marketValue": -479723400,
       "weight": -0.09
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797UE5",
       "ticker": "-",
       "sharesQty": 6000000,
-      "marketValue": 5909152.68,
+      "marketValue": 5909800.8,
       "weight": 0
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WS2",
       "ticker": "-",
       "sharesQty": 60000000,
-      "marketValue": 59618437.2,
+      "marketValue": 59625825,
       "weight": 0.01
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WU7",
       "ticker": "-",
       "sharesQty": 250000000,
-      "marketValue": 246419582.5,
+      "marketValue": 246443387.5,
       "weight": 0.05
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "WTI CRUDEFUTURE FEB27",
       "cusip": "ADI37PDH3",
       "ticker": "CLG7",
       "sharesQty": 3083000,
-      "marketValue": 251017860,
+      "marketValue": 250277940,
       "weight": 0.05
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797VQ7",
       "ticker": "-",
       "sharesQty": 300100000,
-      "marketValue": 292517121.22,
+      "marketValue": 292531351.96,
       "weight": 0.06
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "S+P500 EMINI FUT DEC26",
       "cusip": "ADI2VB4H9",
       "ticker": "ESZ6",
       "sharesQty": 44200,
-      "marketValue": 320958300,
+      "marketValue": 321079850,
       "weight": 0.06
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "MSCI EMGMKT DEC26",
       "cusip": "ADI2VCHN0",
       "ticker": "MESZ6",
       "sharesQty": 228150,
-      "marketValue": 339487200,
-      "weight": 0.06
+      "marketValue": 342909450,
+      "weight": 0.07
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WT0",
       "ticker": "-",
       "sharesQty": 560000000,
-      "marketValue": 537693979.2,
+      "marketValue": 537750763.2,
       "weight": 0.1
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WA1",
       "ticker": "-",
       "sharesQty": 690200000,
-      "marketValue": 668042481.79,
+      "marketValue": 668133967.8,
       "weight": 0.13
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797WJ2",
       "ticker": "-",
       "sharesQty": 825070000,
-      "marketValue": 795290088.43,
+      "marketValue": 795292778.16,
       "weight": 0.15
     },
     {
-      "date": "12/09/2026",
-      "securityName": "JPN YEN CURR FUT DEC26",
-      "cusip": "ADI2RTRS6",
-      "ticker": "JYZ6",
+      "date": "12/10/2026",
+      "securityName": "JPN YEN CURR FUT MAR27",
+      "cusip": "ADI39B292",
+      "ticker": "JYH7",
       "sharesQty": 29732500,
-      "marketValue": 1850104812.5,
+      "marketValue": 1860213862.5,
       "weight": 0.35
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TREASURY BILL",
       "cusip": "912797VR5",
       "ticker": "-",
       "sharesQty": 1920000000,
-      "marketValue": 1864665446.4,
+      "marketValue": 1864963814.4,
       "weight": 0.35
     },
     {
-      "date": "12/09/2026",
+      "date": "12/10/2026",
       "securityName": "TOTAL NET ASSETS",
       "cusip": "-",
       "ticker": "-",
       "sharesQty": null,
-      "marketValue": 5267766529.37,
+      "marketValue": 5271599664.85,
       "weight": null
     }
   ]
